@@ -1,0 +1,9 @@
+digraph G { ordering=out; node [fontname="DejaVu Sans", shape=circle, style=filled, fillcolor="#f4f4f4", color="#999999", fixedsize=true, width=0.45]; edge [color="#666666"];
+r [label="raíz", width=0.6]; g [label="g", fillcolor="#fde3d6", color="#f47230"]; a [label="a", fillcolor="#fde3d6", color="#f47230"]; rr [label="r", fillcolor="#fde3d6", color="#f47230"];
+m [label="m"]; c [label="c"]; ay [label="a"]; i [label="r"]; dots1 [label="…", shape=plaintext, style=""]; dots2 [label="…", shape=plaintext, style=""]; dots3 [label="…", shape=plaintext, style=""]; dots4 [label="…", shape=plaintext, style=""];
+q [label="q"]; dq [label="…", shape=plaintext, style=""];
+r -> g; r -> q; q -> dq; g -> a; a -> m; m -> dots4; a -> rr; rr -> ay; rr -> c; rr -> i;
+ay -> dots2; c -> dots1; i -> dots3;
+l2x [style=invis]; l1 [shape=note, style="", label="garcía …", fixedsize=false]; l2 [shape=note, style="", label="garay …", fixedsize=false]; l3 [shape=note, style="", label="garrido …", fixedsize=false];
+dots1 -> l1 [style=dashed]; dots2 -> l2 [style=dashed]; dots3 -> l3 [style=dashed];
+}

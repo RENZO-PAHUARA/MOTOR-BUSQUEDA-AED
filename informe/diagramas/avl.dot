@@ -1,0 +1,7 @@
+digraph G { node [fontname="DejaVu Sans", shape=circle, style=filled, fillcolor="#dbe9fb", color="#257de0", fixedsize=true, width=0.55]; edge [color="#666666"];
+subgraph cluster_a { label="Antes: insertar 10, 20, 30 (caso RR)"; fontname="DejaVu Sans"; color="#cccccc";
+a10 [label="10\nb=-2", fillcolor="#fde3d6", color="#f47230"]; a20 [label="20"]; a30 [label="30"];
+a10 -> a20; a20 -> a30; x1 [style=invis]; a10 -> x1 [style=invis]; }
+subgraph cluster_b { label="Después: rotación a la izquierda"; fontname="DejaVu Sans"; color="#cccccc";
+b20 [label="20\nb=0"]; b10 [label="10"]; b30 [label="30"]; b20 -> b10; b20 -> b30; }
+}

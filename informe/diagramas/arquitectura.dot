@@ -1,0 +1,13 @@
+digraph G { rankdir=TB; nodesep=0.4; node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f4f4f4", color="#999999"]; edge [color="#666666", fontname="DejaVu Sans", fontsize=9];
+csv [label="personas.csv\n(generador.py)", fillcolor="#fff4d6"];
+menu [label="main.py\nMenú de consola"];
+motor [label="sistema.py\nMotorBusqueda\n(mantiene consistencia)", fillcolor="#e8f1fc"];
+avl [label="Árbol AVL\nclave: código\nguarda objetos Persona\nRF02 RF03 RF06", fillcolor="#dbe9fb"];
+trie [label="Trie\nclave: apellidos\nguarda referencias\nRF04", fillcolor="#fde3d6"];
+heap [label="Max-Heap\nclave: puntaje\nguarda (puntaje, código)\nRF05", fillcolor="#d4f4ec"];
+p [label="Objetos Persona\n(compartidos)", shape=note, fillcolor="#ffffff"];
+csv -> motor [label="RF01 carga"]; menu -> motor [label="RF02-RF10"];
+motor -> avl; motor -> trie; motor -> heap;
+avl -> p [style=dashed]; trie -> p [style=dashed];
+heap -> avl [label="valida código\n(lazy deletion)", style=dotted];
+}
