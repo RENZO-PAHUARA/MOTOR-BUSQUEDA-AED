@@ -1,0 +1,3 @@
+__pycache__/
+datos/personas_1000000.csv
+datos/exp_*.csv
