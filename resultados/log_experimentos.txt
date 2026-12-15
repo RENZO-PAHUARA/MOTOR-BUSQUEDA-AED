@@ -1,0 +1,43 @@
+
+=== E01: 1000 registros ===
+  listo
+  -> /home/claude/proyecto/resultados/construccion.csv
+  -> /home/claude/proyecto/resultados/busquedas.csv
+  -> /home/claude/proyecto/resultados/comparativas.csv
+  -> /home/claude/proyecto/resultados/memoria.csv
+
+=== E02: 10000 registros ===
+  listo
+  -> /home/claude/proyecto/resultados/construccion.csv
+  -> /home/claude/proyecto/resultados/busquedas.csv
+  -> /home/claude/proyecto/resultados/comparativas.csv
+  -> /home/claude/proyecto/resultados/memoria.csv
+
+=== E03: 100000 registros ===
+  listo
+  -> /home/claude/proyecto/resultados/construccion.csv
+  -> /home/claude/proyecto/resultados/busquedas.csv
+  -> /home/claude/proyecto/resultados/comparativas.csv
+  -> /home/claude/proyecto/resultados/memoria.csv
+
+=== E04: 500000 registros ===
+  listo
+  -> /home/claude/proyecto/resultados/construccion.csv
+  -> /home/claude/proyecto/resultados/busquedas.csv
+  -> /home/claude/proyecto/resultados/comparativas.csv
+  -> /home/claude/proyecto/resultados/memoria.csv
+
+=== E05: 1000000 registros ===
+  listo
+  -> /home/claude/proyecto/resultados/construccion.csv
+  -> /home/claude/proyecto/resultados/busquedas.csv
+  -> /home/claude/proyecto/resultados/comparativas.csv
+  -> /home/claude/proyecto/resultados/memoria.csv
+
+=== Orden de inserción ===
+  n = 1000
+  n = 2000
+  n = 4000
+  n = 8000
+  n = 100000
+  -> /home/claude/proyecto/resultados/orden_insercion.csv
